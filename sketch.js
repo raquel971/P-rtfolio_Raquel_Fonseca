@@ -221,7 +221,7 @@ const SECCOES = [
       },
       {
         titulo: "Tecnocolonização", ano: "2023",
-        detalhe: "tecidos diversos e tapeçaria, 80 × 60 cm",
+        detalhe: "Estamparia e tapeçaria, 80 × 60 cm",
         imagem: "images/texteis/02.jpg", slug: "tecnocolonizacao",
         projeto: {
           conceito: ["Escreve aqui o conceito do projeto.", "Segundo parágrafo: processo e materiais."],
