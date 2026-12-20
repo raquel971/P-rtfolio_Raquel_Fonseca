@@ -196,22 +196,26 @@ const SECCOES = [
     obras: [
       {
         titulo: "Performance do Ficar", ano: "2024",
-        detalhe: "tecidos diversos e tecelagem, 80 × 60 cm",
+        detalhe: "Processos de tingimento e tecelagem, 80 × 60 cm",
         imagem: "images/texteis/01.jpg", slug: "performance-do-ficar",
         projeto: {
           conceito: [
-            "Primeiro parágrafo: de onde nasce o projeto e a ideia central.",
-            "Segundo parágrafo: o processo, os materiais e o que quiseste explorar.",
-            "Terceiro parágrafo: o que o trabalho quer dizer ou provocar.",
+            "Na disciplina de Projeto e Tecnologias, no âmbito da Prova de Aptidão Artística, foi solicitada a realização e a conceção de um objeto têxtil contemporâneo partindo do tema “Manual de sobrevivência para tempos irreparáveis”. Como base, parti do texto da antropóloga e artista Fernanda Eugénio e também das muitas chamadas de atenção da minha professora orientadora Andreia de Sá com citações como “Não conseguimos mudar os outros, apenas nós mesmos.”, o que me levou a pensar em como eu não vou conseguir mudar ou causar impacto no mundo à minha volta sem reparar o meu irreparável, ou seja, o manual de sobrevivência para tempos irreparáveis está em mim. Como Nietzsche afirma: “Deves construir algo que te ultrapasse. Mas, primeiro,tens de estar tu próprio construído, rectangular de corpo e alma.” Com isto, efetuei uma reflexão interior profunda sobre o que é irreparável em mim, e descobri que o meu irreparável é a minha necessidade de ser uma máquina humana. Uma máquina que nunca para, com uma pressa constante e não controlada, o que acaba por não me deixar ancorar e fruir. Ao desenvolver essa consciência pesquisando e manuseando, cheguei à conclusão de que tenho de me implicar no problema e tocar na ferida com atenção distribuída. Pensando nisso, propus desenvolver um objeto têxtil tridimensional que, por um lado, parte de dentro de mim e, por outro, estou eu no centro, inspirado em dois artistas têxteis contemporâneos: John K. Raustein e Bea Camacho.",
+            "O objeto consiste num núcleo têxtil muito colorido, composto por tecidos diversos e fragmentados que cosidos, formam um casulo, uma segunda pele têxtil, passível de ser habitada, mas em modo de descanso onde deambula uma tessitura. É um trabalho que possui as minhas medidas corporais em posição fetal, sendo assim um objeto performático. Esta segunda pele têxtil, nasceu na oficina de tinturaria tendo como objetivo obrigar-me a revisitar continuamente cada tecido, ajudando-me a reparar o irreparável, ancorando o meu corpo e alma ao chão, afastando assim a minha pressa constante. Manipulei os tecidos com várias técnicas tais como pintura à mão, matéria de reserva e atadura, com corantes reativos compus uma paleta cromática bastante colorida que torna os tecidos, estando separados, desagregados e fragmentados mas que alinhavados formam um todo.",
+            "A tessitura, no entanto, surge como fenda e rasgão mas simultaneamente como ato de reparação e de respiração no excesso da minha pele hiper texturada e colorida. Esta tessitura de algodão cinzenta, é densa, suave, confortável e macia, transmite uma sensação de tranquilidade devido às modulações subtis dos tons cinza que vão ondulando do cinzento escuro até ao cinzento claro. O percurso da tessitura, ainda assim, não é sempre suave, é interrompido por núcleos vazios, ligeiramente consumidos pelo excesso que vive por debaixo. Tal como, o meu percurso para chegar ao meu intuito com este objeto, também não foi sempre suave, é difícil reparar um irreparável que me consome muitas das vezes mas, não é impossível, é um processo, assim como este objeto foi um processo. Como Nietzsche afirma: “É preciso ainda ter caos dentro de si, para poder dar à luz uma estrela dançante. E digo-vos: ainda tendes caos dentro de vós.",
+            "Rematando, decidi intitular o meu objeto com o nome de “performance do ficar” em consequência, à possibilidade de ser habitável, tendo como propósito ser habitado até o irreparável ser reparado, com isto, ajudo não só eu mas também, as outras máquinas humanas da nossa sociedade moderna atual a “ficar” dando a entender que “ninguém está a correr atrás de vocês.",
           ],
           ficha: [
             { rotulo: "contexto", valor: "Escola Artística António Arroio" },
             { rotulo: "materiais", valor: "tecidos diversos<br>fio<br>tear" },
           ],
           imagens: [
-            { src: "images/texteis/performance-do-ficar/01.jpg", legenda: "Processo de tecelagem", tamanho: "inteira" },
-            { src: "images/texteis/performance-do-ficar/02.jpg", legenda: "Detalhe", tamanho: "metade" },
-            { src: "images/texteis/performance-do-ficar/03.jpg", legenda: "Detalhe", tamanho: "metade" },
+            { src: "images/texteis/03.jpg", legenda: "", tamanho: "inteira" },
+            { src: "images/texteis/06.jpg", legenda: "", tamanho: "metade" },
+            { src: "images/texteis/05.jpg", legenda: "", tamanho: "metade" },
+            { src: "images/texteis/07.jpg", legenda: "", tamanho: "metade" },
+            { src: "images/texteis/08.jpg", legenda: "", tamanho: "metade" },
+            { src: "images/texteis/04.jpg", legenda: "", tamanho: "inteira" },
           ],
         },
       },
