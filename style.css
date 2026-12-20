@@ -45,8 +45,8 @@ nav a.ativo { text-decoration: underline; text-underline-offset: 3px; }
 }
 .tema:hover { background: var(--texto); }
 
-/* conteúdo */
-main { max-width: 1280px; margin: 0 auto; padding: 92px 32px 60px; min-height: 90vh; }
+/* conteúdo (o p5.js cria um <main> vazio por conta própria; aqui não se usa) */
+.conteudo { max-width: 1280px; margin: 0 auto; padding: 92px 32px 60px; min-height: 80vh; }
 
 h1 {
   font-weight: 400;
@@ -63,17 +63,27 @@ h1 em, h2 em {
 /* sobre mim */
 .sobre-grelha {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
   gap: 56px; margin-top: 40px;
 }
+.sobre-grelha.sem-foto { grid-template-columns: minmax(0, 1fr); }
 .retrato { width: 100%; display: block; position: sticky; top: 90px; height: fit-content; }
+
+/* formação e experiência lado a lado */
+.sobre-blocos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 56px;
+  align-content: start;
+}
 .bloco { margin-bottom: 40px; }
 .bloco h3 {
   font-size: .8rem; font-weight: 500; color: var(--suave);
   border-bottom: 1px solid var(--linha);
   padding-bottom: 8px; margin-bottom: 10px;
 }
-.linha { display: flex; justify-content: space-between; gap: 24px; padding: 6px 0; }
+.linha { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 24px; padding: 6px 0; }
+.linha > span:first-child { flex: 1 1 14rem; }
 .linha .data { color: var(--suave); white-space: nowrap; }
 
 /* secções de trabalhos (topo compacto: título e descrição na mesma linha) */
@@ -86,6 +96,7 @@ h1 em, h2 em {
   letter-spacing: -0.02em; line-height: 1.1;
 }
 .topo-seccao p { color: var(--suave); max-width: 560px; margin: 0; }
+.ir-livro { margin-left: auto; text-decoration: underline; text-underline-offset: 3px; }
 
 .grelha {
   display: grid;
@@ -103,6 +114,16 @@ h1 em, h2 em {
 .obra figcaption { margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; }
 .obra figcaption span:last-child { color: var(--suave); }
 .vazio { color: var(--suave); }
+
+/* livro de artista (flipbook) */
+.livro { margin-top: 72px; margin-bottom: 0; scroll-margin-top: 80px; }
+.livro p { color: var(--suave); max-width: 560px; margin-bottom: 16px; }
+.livro-moldura {
+  width: 100%; height: min(80vh, 760px); min-height: 460px;
+  background: var(--linha);
+}
+.livro-moldura iframe { width: 100%; height: 100%; border: 0; display: block; }
+.livro-link { display: inline-block; margin-top: 12px; color: var(--suave); }
 
 /* páginas de projeto */
 .voltar { display: inline-block; margin-bottom: 20px; color: var(--suave); }
@@ -129,6 +150,7 @@ h1 em, h2 em {
 }
 .galeria figure { margin: 0; }
 .galeria img { width: 100%; display: block; }
+.galeria video { width: 100%; display: block; background: var(--linha); }
 .galeria figcaption { margin-top: 8px; color: var(--suave); font-size: .85rem; }
 .img-inteira { grid-column: span 12; }
 .img-metade { grid-column: span 6; }
@@ -159,11 +181,13 @@ footer nav { gap: 0 1.2em; }
 
 @media (max-width: 760px) {
   header { flex-direction: column; gap: 6px; padding: 16px 20px; }
-  main { padding: 130px 20px 40px; }
+  .conteudo { padding: 130px 20px 40px; }
   .sobre-grelha { grid-template-columns: 1fr; gap: 32px; }
+  .sobre-blocos { grid-template-columns: 1fr; }
   .retrato { position: static; }
   .projeto-texto { grid-template-columns: 1fr; gap: 32px; }
   .img-metade { grid-column: span 12; }
   .navegacao-projeto { flex-direction: column; }
+  .ir-livro { margin-left: 0; }
   footer { padding: 20px; }
 }
